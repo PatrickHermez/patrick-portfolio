@@ -115,8 +115,8 @@ kvm-cache-redis  docker-entrypoint.sh redis    Up      127.0.0.1:6379->6379/tcp 
   ];
 
   return (
-    <div className="bg-slate-900/40 border border-slate-800/80 rounded-2xl p-6 space-y-4 backdrop-blur-md">
-      <div className="flex justify-between items-center border-b border-slate-800/80 pb-3">
+    <div className="bg-slate-900/40 border border-slate-800/80 rounded-2xl p-4 sm:p-6 space-y-4 backdrop-blur-md">
+      <div className="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-2.5 border-b border-slate-800/80 pb-3">
         <div className="flex items-center gap-2">
           <Terminal className="w-5 h-5 text-emerald-400" />
           <h4 className="font-sans font-bold text-slate-100 text-sm">Interactive KVM/VPS Console</h4>
@@ -174,21 +174,23 @@ kvm-cache-redis  docker-entrypoint.sh redis    Up      127.0.0.1:6379->6379/tcp 
       </div>
 
       {/* Command prompt inputs */}
-      <div className="flex gap-2.5 items-center bg-slate-950/80 border border-slate-800 p-2.5 rounded-xl">
-        <span className="font-mono text-xs text-slate-400 bg-slate-900 border border-slate-800 px-2 py-0.5 rounded">
-          patrick@kvm-vps:~$
-        </span>
-        <input
-          type="text"
-          value={inputValue}
-          onChange={(e) => setInputValue(e.target.value)}
-          onKeyDown={handleKeyPress}
-          placeholder="Type 'help' or custom commands..."
-          className="bg-transparent text-slate-100 font-mono text-xs focus:outline-none flex-1 placeholder:text-slate-600"
-        />
+      <div className="flex flex-col sm:flex-row gap-2.5 sm:items-center bg-slate-950/80 border border-slate-800 p-2.5 rounded-xl">
+        <div className="flex items-center gap-2.5 flex-1 min-w-0">
+          <span className="font-mono text-xs text-slate-400 bg-slate-900 border border-slate-800 px-2 py-0.5 rounded shrink-0">
+            patrick@kvm-vps:~$
+          </span>
+          <input
+            type="text"
+            value={inputValue}
+            onChange={(e) => setInputValue(e.target.value)}
+            onKeyDown={handleKeyPress}
+            placeholder="Type 'help' or custom commands..."
+            className="bg-transparent text-slate-100 font-mono text-xs focus:outline-none flex-1 placeholder:text-slate-600 min-w-0"
+          />
+        </div>
         <button
           onClick={() => executeCommand(inputValue)}
-          className="bg-cyan-600 hover:bg-cyan-500 text-slate-950 hover:shadow-cyan-950/30 px-3 py-1 rounded text-xs font-bold transition-all shrink-0 cursor-pointer"
+          className="bg-cyan-600 hover:bg-cyan-500 text-slate-950 hover:shadow-cyan-950/30 px-3 py-1.5 sm:py-1 rounded text-xs font-bold transition-all shrink-0 cursor-pointer w-full sm:w-auto text-center"
         >
           EXECUTE
         </button>
