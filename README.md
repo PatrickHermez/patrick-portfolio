@@ -1,20 +1,34 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# Patrick Hermez Developer Suite & Portfolio
 
-# Run and deploy your AI Studio app
+An interactive, high-fidelity developer command center, system architecture designer, and expert server sandbox.
 
-This contains everything you need to run your app locally.
+## Features
 
-View your app in AI Studio: https://ai.studio/apps/cb5d6cc1-125b-4ce0-b216-ff0abdd4fb9d
+- **CV & Interactive Resume**: An overview of Patrick's stack, projects, and credentials.
+- **Topology Board / Architecture Lab**: Drag-and-drop system topology designer with offline DevOps compiler diagnostics.
+- **Performance Suite**: Simulated performance benchmark comparisons.
+- **Shell Terminal Simulator**: Interactive system status terminal.
 
-## Run Locally
+## Development
 
-**Prerequisites:**  Node.js
-
+**Prerequisites:** Node.js (v18+)
 
 1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+   ```bash
+   npm install
+   ```
+
+2. Run the local development server:
+   ```bash
+   npm run dev
+   ```
+
+3. Build the static production bundle:
+   ```bash
+   npm run build
+   ```
+
+4. Preview the production build:
+   ```bash
+   npm run preview
+   ```

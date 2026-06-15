@@ -51,7 +51,7 @@ export function ArchitectureLab() {
   // New connection protocol state
   const [connectProtocol, setConnectProtocol] = useState<NodeConnection["protocol"]>("HTTP/REST");
 
-  // Gemini diagnostic results
+  // Topology diagnostic results
   const [isAnalyzing, setIsAnalyzing] = useState(false);
   const [aiAnalysis, setAiAnalysis] = useState<string | null>(null);
 
