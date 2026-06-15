@@ -1,0 +1,6 @@
+{
+  "name": "Patrick Hermez Command Center",
+  "description": "An interactive, high-fidelity developer command center, system architecture designer, and expert server sandbox optimized for Patrick Hermez.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
